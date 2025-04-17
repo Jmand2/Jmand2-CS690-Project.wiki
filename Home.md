@@ -54,3 +54,6 @@ The system shall generate a grocery list based on the meal plan for the week.
 
 ### UC5: Generate Grocery List
 - [UC5-FR1: The system shall generate a grocery list based on the meal plan
+
+## Constraints
+- The system should run on .NET 8 as a console application.
