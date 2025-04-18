@@ -20,41 +20,28 @@ At the end of the day, Jake reflects on his fitness journey and realizes he’s 
 Create software that helps Jake stay on track with his fitness and nutrition goals by tracking meals, workouts, and generating grocery lists.
 
 ## Use Cases
-### UC1: Create Workout Plans
-The user shall be able to input their availability and goals to generate a weekly workout plan.
+### UC1: Log Meals
+The user shall be able to log meals and track nutritional information such as calories and macros (protein, carbs, fat).
 
-### UC2: Provide Workout Schedules
-The system shall display a personalized workout schedule to the user.
+### UC2: Generate Meal Plan
+The system shall generate a personalized weekly meal plan based on user preferences, goals, and nutritional requirements.
 
-### UC3: Track Workouts
-The user shall log completed workouts and track progress over time.
-
-### UC4: Track Macros and Nutrition
-The system shall allow the user to input meals and track macros (protein, carbs, fat).
-
-### UC5: Generate Grocery List
-The system shall generate a grocery list based on the meal plan for the week.
+### UC3: Generate Grocery List
+The system shall generate a grocery shopping list based on the weekly meal plan.
 
 ## Requirements
-### UC1: Create Workout Plans
-- [UC1-FR1: The user shall enter availability]
-- [UC1-FR2: The user shall choose workout goals]
-- [UC1-FR3: The system shall generate a weekly workout plan]
+### UC1: Log Meals
+- [UC1-FR1: The user shall enter meal preferences]
+- [UC1-FR2: The user shall log meals]
+- [UC1-FR3: The system shall calculate total calories and macros]
 - [UC1-NFR1: The system shall be easy to use and guide the user step-by-step]
-- [UC1-NFR2: The system should respond within 2 seconds when generating a workout plan]
 
-### UC2: Provide Workout Schedules
-- [UC2-FR1: The system shall display a personalized workout schedule]
-- [UC2-NFR1: The system should respond within 2 seconds when generating a workout plan]
+### UC2: Generate Meal Plan
+- [UC2-FR1: The system shall generate a weekly meal plan]
+- [UC2-NFR1: The system should respond within 2 seconds when generating a meal plan]
 
-### UC3: Track Workouts
-- [UC3-FR1: The user shall log completed workouts]
-
-### UC4: Track Macros and Nutrition
-- [UC4-FR1: The user shall input meals]
-
-### UC5: Generate Grocery List
-- [UC5-FR1: The system shall generate a grocery list based on the meal plan
+### UC3: Generate Grocery List
+- [UC3-FR1: The system shall generate a grocery list based on meal plan]
 
 ## Constraints
 - The system should run on .NET 8 as a console application.
