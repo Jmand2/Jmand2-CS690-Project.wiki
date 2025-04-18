@@ -41,6 +41,7 @@ The system shall generate a grocery list based on the meal plan for the week.
 - [UC1-FR2: The user shall choose workout goals]
 - [UC1-FR3: The system shall generate a weekly workout plan]
 - [UC1-NFR1: The system shall be easy to use and guide the user step-by-step]
+- [UC1-NFR2: The system should respond within 2 seconds when generating a workout plan]
 
 ### UC2: Provide Workout Schedules
 - [UC2-FR1: The system shall display a personalized workout schedule]
