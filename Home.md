@@ -31,14 +31,14 @@ The system shall generate a grocery shopping list based on the weekly meal plan.
 
 ## Requirements
 ### UC1: Log Meals
-- [UC1-FR1: The user shall enter meal preferences]
-- [UC1-FR2: The user shall log meals]
-- [UC1-FR3: The system shall calculate total calories and macros]
-- [UC1-NFR1: The system shall be easy to use and guide the user step-by-step]
+- [UC1-FR1: The user shall enter meal preferences](../../issues/1)
+- [UC1-FR2: The user shall log meals](../../issues/2)
+- [UC1-FR3: The system shall calculate total calories and macros](../../issues/3)
+- [UC1-NFR1: The system shall be easy to use and guide the user step-by-step](../../issues/4)
 
 ### UC2: Generate Meal Plan
-- [UC2-FR1: The system shall generate a weekly meal plan]
-- [UC2-NFR1: The system should respond within 2 seconds when generating a meal plan]
+- [UC2-FR1: The system shall generate a weekly meal plan](../../issues/5)
+- [UC2-NFR1: The system should respond within 2 seconds when generating a meal plan](../../issues/6)
 
 ### UC3: Generate Grocery List
 - [UC3-FR1: The system shall generate a grocery list based on meal plan](../../issues/7)
