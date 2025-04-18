@@ -41,7 +41,7 @@ The system shall generate a grocery shopping list based on the weekly meal plan.
 - [UC2-NFR1: The system should respond within 2 seconds when generating a meal plan]
 
 ### UC3: Generate Grocery List
-- [UC3-FR1: The system shall generate a grocery list based on meal plan]
+- [UC3-FR1: The system shall generate a grocery list based on meal plan](../../issues/7)
 
 ## Constraints
 - The system should run on .NET 8 as a console application.
