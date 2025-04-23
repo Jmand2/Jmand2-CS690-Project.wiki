@@ -2,6 +2,9 @@
 
 This app is a C# console application developed in .NET 8.
 
+## How to Download as Zip
+Release 1 : https://github.com/Jmand2/Jmand2-CS690-Project/releases/tag/v1.0.0 
+
 ## How to Run Using GitHub Codespaces
 
 1. Open this repository in GitHub.
