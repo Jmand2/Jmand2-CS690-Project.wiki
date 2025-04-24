@@ -1,8 +1,6 @@
 
 ---
 
-## ✅ WIKI PAGE 2: User Documentation
-
 **Title**: `User Documentation`
 
 ```markdown
