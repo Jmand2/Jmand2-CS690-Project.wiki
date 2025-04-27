@@ -7,6 +7,7 @@ This app is a C# console application developed in .NET 8.
 Click on your chosen link below where the zip is located
 
 Release 1 : https://github.com/Jmand2/Jmand2-CS690-Project#:~:text=JakeFitnessApp%2Dv1.0.0.zip
+
 Release 2 : [JakeFitnessApp-v2.0.0.zip](https://github.com/Jmand2/Jmand2-CS690-Project/blob/main/JakeFitnessApp-v2.0.0.zip)
 
 
