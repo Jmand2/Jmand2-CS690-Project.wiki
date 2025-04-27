@@ -6,51 +6,143 @@
 ```markdown
 # User Documentation
 
-Jake's Fitness App is a nutrition-focused console tool to help users:
-- Set dietary preferences
-- Log meals
-- Automatically generate a 7-day meal plan
-- Produce a grocery list from the plan
+## 1. Launching the Application
+
+After running the application (`dotnet run`), you will see:
+
+```
+Welcome to Jake's Fitness App!
+Tip: Set your preferences first to generate plans correctly.
+
+Menu:
+1. Set Preferences
+2. Log a Meal
+3. Generate Weekly Meal Plan
+4. Generate Grocery List
+5. Exit
+Enter your choice:
+```
+
+Type the number corresponding to your choice.
 
 ---
 
-## 💻 Menu Options
+## 2. Setting Your Preferences
 
-### 1. Set Preferences
-Input your daily calorie, protein, carb, and fat goals.
+Choose **Option 1** from the menu to set your daily nutrition goals.
 
-### 2. Log a Meal
-Select a meal from a preset list.  
-Each includes its calories and macros.  
-After logging, a daily nutrition summary is shown.
+You will be prompted to enter:
 
-### 3. Generate Weekly Meal Plan
-Creates a 7-day plan with 3 meals/day that align with your preferences.
+- Target daily calories (e.g., `2000`)
+- Target daily protein in grams (e.g., `150`)
+- Target daily carbs in grams (e.g., `200`)
+- Target daily fat in grams (e.g., `70`)
 
-### 4. Generate Grocery List
-Builds a shopping list based on ingredients in the generated meal plan.
+Example interaction:
 
-### 5. Exit
-Ends the program.
+```
+Enter target daily calories: 2000
+Enter target daily protein (g): 150
+Enter target daily carbs (g): 200
+Enter target daily fat (g): 70
+Preferences set successfully!
+```
 
----
-
-## 🔍 Tips for First-Time Users
-
-- Always **set your preferences (Option 1)** before using Options 3 or 4.
-- Use **whole numbers only** for calories and macronutrients.
-- If you enter a non-number, the app will prompt you again.
-- If you try to generate a meal plan without preferences, it will warn you.
-- If no meal plan is created, the grocery list will not work.
+Preferences must be set before generating a meal plan.
 
 ---
 
-## 💡 Sample Use Case
+## 3. Logging a Meal
 
-1. Select Option 1 and enter:
-   - 1800 calories, 120g protein, 150g carbs, 60g fat
-2. Select Option 2 → Log “Chicken Salad”
-3. Select Option 3 → View your weekly plan
-4. Select Option 4 → Review your grocery list
+Choose **Option 2** to log a meal.
+
+The app will display:
+
+```
+Available Meals:
+1. Protein Shake (Calories: 200, Protein: 25g, Carbs: 10g, Fat: 5g)
+2. Chicken Salad (Calories: 400, Protein: 30g, Carbs: 20g, Fat: 15g)
+3. Oatmeal (Calories: 300, Protein: 10g, Carbs: 50g, Fat: 5g)
+4. Grilled Salmon (Calories: 500, Protein: 35g, Carbs: 10g, Fat: 30g)
+Enter the number of the meal to log:
+```
+
+Type the number corresponding to the meal.
+
+Example:
+
+```
+2
+Meal logged successfully!
+```
+
+You can log multiple meals if desired.
 
 ---
+
+## 4. Generating a Weekly Meal Plan
+
+Choose **Option 3** to generate a 7-day meal plan.
+
+Example output:
+
+```
+Day 1:
+- Oatmeal
+- Chicken Salad
+- Protein Shake
+
+Day 2:
+- Grilled Salmon
+- Oatmeal
+- Protein Shake
+
+...
+```
+
+Each day includes three meals based on your calorie targets.
+
+Make sure you set your preferences before using this option.
+
+---
+
+## 5. Generating a Grocery List
+
+Choose **Option 4** after generating a meal plan.
+
+The app will display:
+
+```
+Grocery List:
+- Oats: 4 unit(s)
+- Milk: 6 unit(s)
+- Chicken Breast: 3 unit(s)
+- Lettuce: 3 unit(s)
+- Tomato: 3 unit(s)
+- Salmon: 2 unit(s)
+- Broccoli: 2 unit(s)
+- Olive Oil: 2 unit(s)
+```
+
+The grocery list sums and deduplicates all ingredients from your meal plan.
+
+---
+
+## 6. Exiting the Application
+
+Choose **Option 5** to exit the application.
+
+```
+Goodbye!
+```
+
+Application will close cleanly.
+
+---
+
+## Tips for Best Results
+
+- Always **set your preferences first** before trying to generate meal plans or grocery lists.
+- Enter **whole numbers only** for all nutrition targets.
+- If invalid input is entered, the app will prompt you to correct it.
+- You can log as many meals as you like before creating a plan.
